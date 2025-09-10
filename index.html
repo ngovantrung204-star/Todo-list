@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="to-do list.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>To-do List</h1>
+            <p>Quản lý công việc hằng ngày</p>
+        </div>
+        <div class="input-section">
+            <div class="input-container">
+                <input type ="text" id="taskInput" placeholder="Nhập công việc...">
+                <button id="addBtn">Thêm</button>
+            </div>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" id="totalTasks">0</div>
+                    <div class="stat-label">Tổng số</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="completedTasks">0</div>
+                    <div class="stat-label">Đã hoàn thành</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" id="pendingTasks">0</div>
+                    <div class="stat-label">Chưa hoàn thành</div>
+            </div>
+        </div>
+        <div class="filer-buttons">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="completed">Đã hoàn thành</button>
+                <button class="filter-btn" data-filter="pending">Chưa hoàn thành</button>
+            </div>
+        <div class="task-list" id="taskList">
+           <div class="emppty-state">
+            <h3>Chưa có công việc nào</h3>
+            <p>Hãy thêm công việc để bắt đầu quản lý</p>
+           </div>
+    </div>
+</body>
+</html>
